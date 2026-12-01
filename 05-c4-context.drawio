@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="c4-context-tourism" name="05-C4-Context">
+    <mxGraphModel dx="1738" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;" value="C4 Context — туристік фирманы басқарудың веб-жүйесі" vertex="1">
+          <mxGeometry height="50" width="800" x="300" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" value="Туристік фирманы басқарудың веб-жүйесі&lt;br&gt;&lt;br&gt;Турларды іздеу және таңдау&lt;br&gt;Жекелендірілген ұсыныстар&lt;br&gt;Брондау және төлем&lt;br&gt;Виза құжаттарын дайындау&lt;br&gt;ИИ көмекшісі" vertex="1">
+          <mxGeometry height="260" width="440" x="480" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Клиент&lt;br&gt;&lt;br&gt;Турларды қарайды&lt;br&gt;Брондау жасайды&lt;br&gt;Виза құжаттарын дайындайды" vertex="1">
+          <mxGeometry height="170" width="260" x="50" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Әкімші / туристік агент&lt;br&gt;&lt;br&gt;Турларды және брондауларды басқарады&lt;br&gt;Клиенттерге көмектеседі" vertex="1">
+          <mxGeometry height="150" width="260" x="50" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Сыртқы жүйе: ИИ сервис&lt;br&gt;&lt;br&gt;Құжаттар тізімін түсіндіру&lt;br&gt;Анкетаны тексеруге көмектесу" vertex="1">
+          <mxGeometry height="150" width="260" x="1080" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Сыртқы жүйе: төлем сервисі&lt;br&gt;&lt;br&gt;Төлемді өңдеу және мәртебесін қайтару" vertex="1">
+          <mxGeometry height="130" width="260" x="1080" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="Сыртқы жүйе: Email сервисі&lt;br&gt;&lt;br&gt;Брондау және құжаттар туралы хабарлама жіберу" vertex="1">
+          <mxGeometry height="140" width="260" x="1080" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="10" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="3" value="HTTPS: тур іздеу, брондау, құжат деректерін жіберу">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="3" value="HTTPS: турлар мен брондауларды басқару">
+          <mxGeometry relative="1" x="0.0627" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="565" />
+              <mxPoint x="395" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="6" value="HTTPS/JSON: виза құжаттары бойынша сұрау">
+          <mxGeometry relative="1" x="-0.0644" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="360" />
+              <mxPoint x="1000" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="7" value="HTTPS/JSON: төлем сұрауы">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="370" />
+              <mxPoint x="1040" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" source="7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="3" value="HTTPS/JSON: төлем мәртебесі">
+          <mxGeometry relative="1" x="0.0455" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="450" />
+              <mxPoint x="960" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="8" value="HTTPS/JSON: email хабарламасын жіберу">
+          <mxGeometry relative="1" x="-0.3611" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="340" />
+              <mxPoint x="1370" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;strokeColor=#666666;" target="3" value="HTTPS/JSON: жіберу нәтижесі">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
